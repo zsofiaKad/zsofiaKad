@@ -1,5 +1,7 @@
 ![banner](png/banner.png) 
 
+**[Visita mi portfolio web — Digital Product & Data Analytics](https://zsofiakad.github.io/zsofiaKad/)**
+
 Soy **Digital Product Analyst** con experiencia en datos, customer experience y operaciones, trabajando en entornos donde el análisis tiene impacto directo en decisiones de negocio. Colaboro con distintos equipos y stakeholders para entender problemas, definir métricas clave y transformar datos en acciones concretas que mejoren productos y resultados. Trabajo con datos reales para analizar el comportamiento de usuarios, optimizar procesos y apoyar decisiones estratégicas basadas en evidencia. 
 
 Este perfil combina **proyectos profesionales** (anonimizados) y **proyectos formativos** con un enfoque práctico y educativo. 
