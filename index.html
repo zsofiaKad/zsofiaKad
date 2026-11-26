@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zsófia — Digital Product Analyst turning data into decisions through product analytics, business intelligence and AI.">
+  <meta name="theme-color" content="#101827">
+  <title>Zsófia | Digital Product & Data Analytics</title>
+  <style>
+    :root{--ink:#101827;--ink2:#192438;--paper:#f5f3ee;--white:#fff;--muted:#aab4c3;--text:#202b3a;--accent:#f08a68;--line:rgba(255,255,255,.13);--shadow:0 22px 60px rgba(16,24,39,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+    .nav{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}.navin{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-weight:800;letter-spacing:.08em;font-size:14px}.brand span{color:var(--accent)}.navlinks{display:flex;align-items:center;gap:28px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#d1d8e2}.navlinks a:hover{color:var(--accent)}
+    .lang{border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;border-radius:99px;padding:7px 12px;font:inherit;font-size:11px;cursor:pointer}
+    .hero{background:radial-gradient(circle at 82% 24%,rgba(240,138,104,.17),transparent 28%),linear-gradient(125deg,#101827,#19263a 72%,#24334a);color:#fff;min-height:680px;padding:160px 0 100px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(255,255,255,.08);border-radius:50%;right:-120px;bottom:-260px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.018)}
+    .eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:700;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:30px;height:1px;background:var(--accent)}
+    h1{font-size:clamp(48px,7.3vw,88px);line-height:.99;letter-spacing:-.065em;max-width:850px;margin:24px 0 24px;font-weight:750}.hero h1 em{font-style:normal;color:var(--accent)}
+    .lead{font-size:18px;max-width:620px;color:#c7d0dc;line-height:1.75}.heroactions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:4px;font-size:12px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;transition:.2s}
+    .btn.primary{background:var(--accent);color:#151d2b}.btn.primary:hover{transform:translateY(-3px);box-shadow:0 10px 28px #f08a6840}.btn.ghost{border:1px solid rgba(255,255,255,.28);color:#fff}.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+    .herofoot{display:flex;gap:34px;margin-top:78px;color:#aeb9c8;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.herofoot strong{display:block;color:#fff;font-size:13px;letter-spacing:0;margin-top:5px}
+    section{padding:105px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#bf6d52;font-weight:800}.sectionhead h2{font-size:clamp(34px,4vw,50px);line-height:1.05;letter-spacing:-.05em;margin:12px 0 0;color:var(--ink)}.sectionhead p{max-width:390px;color:#687386;margin:0;font-size:14px}
+    .aboutgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:start}.aboutcopy{font-size:17px;line-height:1.85;color:#4d5969}.aboutcopy strong{color:var(--ink)}.principles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .principle{background:#fff;padding:22px;border:1px solid #e9e6df;min-height:145px}.num{font-size:11px;color:#c47a60;font-weight:800;letter-spacing:.15em}.principle h3{font-size:16px;margin:16px 0 6px;color:var(--ink)}.principle p{font-size:12px;color:#788292;margin:0;line-height:1.6}
+    .projects{background:#eceae4}.projectgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:#fff;padding:30px;border:1px solid #e3e0d9;display:flex;flex-direction:column;min-height:310px;transition:.25s}.project:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.projecttop{display:flex;justify-content:space-between;align-items:center}.projectno{font-size:11px;color:#c47a60;font-weight:800;letter-spacing:.15em}.projecttype{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#788292}.project h3{font-size:24px;letter-spacing:-.035em;line-height:1.2;margin:28px 0 12px;color:var(--ink)}.project p{font-size:13px;color:#687386;line-height:1.75;margin:0 0 20px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}.tag{font-size:10px;background:#f2f1ed;color:#566174;padding:6px 9px;border-radius:2px}.projectlink{margin-top:23px;display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#bd6d53}.projectlink:hover{gap:14px}
+    .stackgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stackitem{border-top:2px solid var(--ink);padding:18px 0}.stackitem h3{font-size:14px;margin:0 0 8px;color:var(--ink)}.stackitem p{font-size:12px;color:#758092;margin:0}
+    .statement{background:var(--ink);color:#fff;padding:82px 0}.statement .wrap{display:flex;justify-content:space-between;align-items:center;gap:35px}.statement h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.05em;line-height:1.12;max-width:680px;margin:0}.statement h2 em{font-style:normal;color:var(--accent)}
+    .contact{background:#fff}.contactgrid{display:flex;justify-content:space-between;align-items:end;gap:30px}.contact h2{font-size:clamp(38px,5vw,62px);letter-spacing:-.06em;line-height:1;margin:14px 0 18px;color:var(--ink)}.contact p{color:#6e7989;max-width:480px}.contactlinks{display:flex;gap:12px;flex-wrap:wrap}.contactlinks a{padding:13px 17px;border:1px solid #e5e2dc;font-size:12px;font-weight:750}.contactlinks a:hover{border-color:var(--accent);color:#bd6d53}
+    footer{background:var(--ink);color:#aeb8c7;padding:24px 0;font-size:11px}.footerin{display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,600px)}.navin{height:70px}.navlinks{gap:12px}.navlinks a{display:none}.hero{min-height:640px;padding:135px 0 75px}.herofoot{gap:20px;flex-wrap:wrap;margin-top:55px}.sectionhead,.statement .wrap,.contactgrid{display:block}.sectionhead p{margin-top:18px}.aboutgrid{grid-template-columns:1fr;gap:30px}.projectgrid{grid-template-columns:1fr}.stackgrid{grid-template-columns:1fr 1fr}.statement .btn{margin-top:25px}.contactlinks{margin-top:25px}.footerin{display:block}.footerin span{display:block;margin-top:5px}}
+    @media(max-width:420px){h1{font-size:48px}.principles{grid-template-columns:1fr}.stackgrid{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap navin">
+    <a class="brand" href="#">ZS<span>.</span>K</a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about" data-en="About" data-es="Sobre mí">About</a>
+      <a href="#projects" data-en="Projects" data-es="Proyectos">Projects</a>
+      <a href="#stack" data-en="Expertise" data-es="Tecnologías">Expertise</a>
+      <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
+      <button class="lang" id="langToggle" type="button" aria-label="Change language">ES</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow" data-en="Digital Product · Data · AI" data-es="Producto digital · Datos · IA">Digital Product · Data · AI</div>
+      <h1 data-en="Turning data<br>into <em>decisions.</em>" data-es="Transformando datos<br>en <em>decisiones.</em>">Turning data<br>into <em>decisions.</em></h1>
+      <p class="lead" data-en="I connect product thinking, analytics and technology to turn complex business questions into clear, actionable insights." data-es="Conecto visión de producto, analítica y tecnología para transformar preguntas complejas de negocio en insights claros y accionables.">I connect product thinking, analytics and technology to turn complex business questions into clear, actionable insights.</p>
+      <div class="heroactions">
+        <a class="btn primary" href="#projects" data-en="Explore selected work ↘" data-es="Ver proyectos destacados ↘">Explore selected work ↘</a>
+        <a class="btn ghost" href="https://github.com/zsofiaKad" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </div>
+      <div class="herofoot">
+        <div><span data-en="Focus" data-es="Enfoque">Focus</span><strong>Product & Business Impact</strong></div>
+        <div><span>Toolkit</span><strong>SQL · Power BI · Python · AI</strong></div>
+        <div><span data-en="Approach" data-es="Método">Approach</span><strong data-en="Evidence first" data-es="Primero, la evidencia">Evidence first</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sectionhead">
+        <div><div class="kicker" data-en="01 / About" data-es="01 / Sobre mí">01 / About</div><h2 data-en="Business questions.<br>Data-led answers." data-es="Preguntas de negocio.<br>Respuestas basadas en datos.">Business questions.<br>Data-led answers.</h2></div>
+        <p data-en="The value of analytics is not in producing more data. It is in helping people make better decisions." data-es="El valor de la analítica no está en producir más datos, sino en ayudar a tomar mejores decisiones.">The value of analytics is not in producing more data. It is in helping people make better decisions.</p>
+      </div>
+      <div class="aboutgrid">
+        <div class="aboutcopy" data-en="I am a <strong>Digital Product Analyst</strong> working across data, customer experience and product operations. I collaborate with multidisciplinary teams to understand business challenges, define meaningful metrics and translate evidence into actions that improve products and outcomes.<br><br>My work combines professional, anonymised use cases with hands-on analytical projects. I start with the problem, challenge assumptions and focus on making the result useful." data-es="Soy <strong>Digital Product Analyst</strong> y trabajo en la intersección de datos, experiencia de cliente y operaciones de producto. Colaboro con equipos multidisciplinares para entender retos de negocio, definir métricas relevantes y convertir la evidencia en acciones que mejoren productos y resultados.<br><br>Combino casos profesionales anonimizados con proyectos prácticos de analítica. Empiezo por el problema, cuestiono las hipótesis y me centro en que el resultado sea útil.">I am a <strong>Digital Product Analyst</strong> working across data, customer experience and product operations. I collaborate with multidisciplinary teams to understand business challenges, define meaningful metrics and translate evidence into actions that improve products and outcomes.<br><br>My work combines professional, anonymised use cases with hands-on analytical projects. I start with the problem, challenge assumptions and focus on making the result useful.</div>
+        <div class="principles">
+          <article class="principle"><span class="num">01</span><h3 data-en="Business first" data-es="Primero el negocio">Business first</h3><p data-en="Start with the decision to be made, not the tool to be used." data-es="Partir de la decisión que hay que tomar, no de la herramienta.">Start with the decision to be made, not the tool to be used.</p></article>
+          <article class="principle"><span class="num">02</span><h3 data-en="Evidence over assumptions" data-es="Evidencia, no suposiciones">Evidence over assumptions</h3><p data-en="Work with imperfect data and make limitations visible." data-es="Trabajar con datos imperfectos y hacer visibles sus límites.">Work with imperfect data and make limitations visible.</p></article>
+          <article class="principle"><span class="num">03</span><h3 data-en="Clarity matters" data-es="La claridad importa">Clarity matters</h3><p data-en="Turn complex analysis into a story people can act on." data-es="Convertir análisis complejos en historias que permitan actuar.">Turn complex analysis into a story people can act on.</p></article>
+          <article class="principle"><span class="num">04</span><h3 data-en="Impact is the goal" data-es="El impacto es el objetivo">Impact is the goal</h3><p data-en="Connect metrics, workflows and outcomes." data-es="Conectar métricas, procesos y resultados.">Connect metrics, workflows and outcomes.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <div class="sectionhead">
+        <div><div class="kicker" data-en="02 / Selected work" data-es="02 / Proyectos destacados">02 / Selected work</div><h2 data-en="From analysis<br>to action." data-es="Del análisis<br>a la acción.">From analysis<br>to action.</h2></div>
+        <p data-en="A selection of business-focused projects, combining professional scenarios and practical analytical work." data-es="Una selección de proyectos orientados a negocio que combina escenarios profesionales y trabajo analítico práctico.">A selection of business-focused projects, combining professional scenarios and practical analytical work.</p>
+      </div>
+      <div class="projectgrid">
+        <article class="project">
+          <div class="projecttop"><span class="projectno">PROJECT 01</span><span class="projecttype" data-en="Business intelligence" data-es="Business intelligence">Business intelligence</span></div>
+          <h3>Jupiter — Real Estate Investment Analysis</h3>
+          <p data-en="Market analysis of tourist destinations in Spain, integrating multiple data sources to identify price, profitability and seasonality drivers. The work translated findings into strategic recommendations for a €300M investment scenario." data-es="Análisis de mercado de destinos turísticos en España, integrando múltiples fuentes para identificar variables de precio, rentabilidad y estacionalidad. El trabajo convierte los hallazgos en recomendaciones estratégicas para un escenario de inversión de 300 M€.">Market analysis of tourist destinations in Spain, integrating multiple data sources to identify price, profitability and seasonality drivers. The work translated findings into strategic recommendations for a €300M investment scenario.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Web scraping</span><span class="tag">Power BI</span></div>
+          <a class="projectlink" href="https://github.com/zsofiaKad/zsofiaKad/tree/main/master-final-project" target="_blank" rel="noreferrer" data-en="Explore project ↗" data-es="Ver proyecto ↗">Explore project ↗</a>
+        </article>
+        <article class="project">
+          <div class="projecttop"><span class="projectno">PROJECT 02</span><span class="projecttype" data-en="Product analytics" data-es="Analítica de producto">Product analytics</span></div>
+          <h3>Excursion Sales & Cancellation Analysis</h3>
+          <p data-en="An anonymised professional use case exploring cancellation patterns, revenue impact and operational trends, supported by a dashboard designed for decision-making." data-es="Caso profesional anonimizado que analiza patrones de cancelación, impacto en ingresos y tendencias operativas, apoyado por un dashboard orientado a la toma de decisiones.">An anonymised professional use case exploring cancellation patterns, revenue impact and operational trends, supported by a dashboard designed for decision-making.</p>
+          <div class="tags"><span class="tag">Snowflake</span><span class="tag">SQL</span><span class="tag">Power BI</span></div>
+          <a class="projectlink" href="https://github.com/zsofiaKad/zsofiaKad/tree/main/power-bi" target="_blank" rel="noreferrer" data-en="Explore project ↗" data-es="Ver proyecto ↗">Explore project ↗</a>
+        </article>
+        <article class="project">
+          <div class="projecttop"><span class="projectno">PROJECT 03</span><span class="projecttype" data-en="Exploratory data analysis" data-es="Análisis exploratorio">Exploratory data analysis</span></div>
+          <h3>EDA — Data Analysis Challenge</h3>
+          <p data-en="A second-place challenge project analysing success trends in the K-pop industry and identifying opportunities for audience growth in Spain and LATAM through data storytelling." data-es="Proyecto premiado con el segundo puesto que analiza tendencias de éxito en la industria K-pop e identifica oportunidades de crecimiento de audiencia en España y LATAM mediante storytelling con datos.">A second-place challenge project analysing success trends in the K-pop industry and identifying opportunities for audience growth in Spain and LATAM through data storytelling.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">EDA</span></div>
+          <a class="projectlink" href="https://github.com/zsofiaKad/zsofiaKad/tree/main/python" target="_blank" rel="noreferrer" data-en="Explore project ↗" data-es="Ver proyecto ↗">Explore project ↗</a>
+        </article>
+        <article class="project">
+          <div class="projecttop"><span class="projectno">PROJECT 04</span><span class="projecttype" data-en="Marketing analytics" data-es="Analítica de marketing">Marketing analytics</span></div>
+          <h3>SQL Marketing Data Analysis</h3>
+          <p data-en="A practical analysis of traffic, conversion funnels, A/B testing, landing-page performance, acquisition channels and user behaviour." data-es="Análisis práctico de tráfico, embudos de conversión, pruebas A/B, rendimiento de landing pages, canales de adquisición y comportamiento de usuarios.">A practical analysis of traffic, conversion funnels, A/B testing, landing-page performance, acquisition channels and user behaviour.</p>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Marketing analytics</span></div>
+          <a class="projectlink" href="https://github.com/zsofiaKad/zsofiaKad/tree/main/sql" target="_blank" rel="noreferrer" data-en="Explore project ↗" data-es="Ver proyecto ↗">Explore project ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack">
+    <div class="wrap">
+      <div class="sectionhead"><div><div class="kicker" data-en="03 / Expertise" data-es="03 / Tecnologías">03 / Expertise</div><h2 data-en="Tools are means.<br>Insight is the value." data-es="Las herramientas son el medio.<br>El insight es el valor.">Tools are means.<br>Insight is the value.</h2></div><p data-en="A practical toolkit to explore data, understand digital products and communicate what matters." data-es="Un conjunto de herramientas prácticas para explorar datos, entender productos digitales y comunicar lo importante.">A practical toolkit to explore data, understand digital products and communicate what matters.</p></div>
+      <div class="stackgrid">
+        <div class="stackitem"><h3>Data & Querying</h3><p>SQL · Snowflake · Python · Pandas</p></div>
+        <div class="stackitem"><h3>Business Intelligence</h3><p>Power BI · DAX · Data modelling</p></div>
+        <div class="stackitem"><h3>Product Analytics</h3><p>GA4 · GTM · KPIs · Funnels</p></div>
+        <div class="stackitem"><h3>AI & Automation</h3><p>AI agents · Workflows · Automation</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement">
+    <div class="wrap"><h2 data-en="Good analysis explains what happened.<br><em>Great analysis changes what happens next.</em>" data-es="Un buen análisis explica qué ha pasado.<br><em>Un gran análisis cambia lo que pasa después.</em>">Good analysis explains what happened.<br><em>Great analysis changes what happens next.</em></h2><a class="btn primary" href="#contact" data-en="Let's connect ↗" data-es="Hablemos ↗">Let's connect ↗</a></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contactgrid">
+      <div><div class="kicker" data-en="04 / Contact" data-es="04 / Contacto">04 / Contact</div><h2 data-en="Let's make<br>data useful." data-es="Hagamos que<br>los datos aporten.">Let's make<br>data useful.</h2><p data-en="Interested in product analytics, data-driven decision-making or the practical use of AI? Find me here:" data-es="¿Te interesa la analítica de producto, la toma de decisiones basada en datos o la aplicación práctica de la IA? Puedes encontrarme aquí:">Interested in product analytics, data-driven decision-making or the practical use of AI? Find me here:</p></div>
+      <div class="contactlinks"><a href="https://github.com/zsofiaKad" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/zsofia-kadler/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footerin"><strong>ZS<span style="color:#f08a68">.</span>K — DIGITAL PRODUCT & DATA</strong><span>© <span id="year"></span> · Built with clarity and curiosity.</span></div></footer>
+<script>
+  const toggle=document.getElementById('langToggle');
+  let lang='en';
+  toggle.addEventListener('click',()=>{
+    lang=lang==='en'?'es':'en';
+    document.documentElement.lang=lang;
+    document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});
+    toggle.textContent=lang==='en'?'ES':'EN';
+  });
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
